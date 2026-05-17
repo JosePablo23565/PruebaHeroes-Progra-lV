@@ -1,0 +1,15 @@
+CREATE DATABASE SuperHeroesDB;
+GO
+
+USE SuperHeroesDB;
+GO
+
+CREATE TABLE Heroes (
+    Id INT IDENTITY(1,1) PRIMARY KEY,
+    Nombre VARCHAR(100) NOT NULL,
+    Genero VARCHAR(50) NOT NULL,
+    Poderes VARCHAR(200) NOT NULL
+);
+GO
+
+SELECT * FROM Heroes;
